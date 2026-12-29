@@ -21,7 +21,7 @@ ingredient, a straight multiplier, or what's actually in your pantry. The value 
 in your head is correctness in the kitchen: the app knows eggs can't be halved, that "a pinch of
 salt" doesn't scale, and that a cake baked at 1.5× the batch doesn't bake for 1.5× the time.
 
-![ProPortion dashboard](/assets/images/projects/proportion/home.png)
+![ProPortion dashboard](/assets/images/projects/proportion/home.webp)
 
 ## What it does
 
@@ -37,7 +37,7 @@ salt" doesn't scale, and that a cake baked at 1.5× the batch doesn't bake for 1
   weight, volume and count (including imperial units).
 - Italian, English, Spanish and Catalan. Light/dark themes, Material You support.
 
-![Cooking mode](/assets/images/projects/proportion/cook-mode.png)
+![Cooking mode](/assets/images/projects/proportion/cook-mode.webp)
 
 ## License and privacy
 

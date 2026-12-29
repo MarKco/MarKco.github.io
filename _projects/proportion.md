@@ -22,7 +22,7 @@ rispetto a fare i conti a mente è la correttezza in cucina: l'app sa che le uov
 dimezzare, che "un pizzico di sale" non si scala, e che una torta cotta a 1,5× la dose non cuoce
 per 1,5× il tempo.
 
-![Dashboard di ProPortion](/assets/images/projects/proportion/home.png)
+![Dashboard di ProPortion](/assets/images/projects/proportion/home.webp)
 
 ## Cosa fa
 
@@ -38,7 +38,7 @@ per 1,5× il tempo.
   volume e quantità (incluse unità imperiali).
 - Italiano, inglese, spagnolo e catalano. Temi chiari/scuri, supporto Material You.
 
-![Modalità cottura](/assets/images/projects/proportion/cook-mode.png)
+![Modalità cottura](/assets/images/projects/proportion/cook-mode.webp)
 
 ## Licenza e privacy
 
