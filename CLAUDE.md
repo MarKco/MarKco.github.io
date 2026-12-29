@@ -36,3 +36,11 @@ esplicita, mai in autonomia — vedi regola sotto sul confermare prima di pubbli
 - Prima di pubblicare/committare qualsiasi cosa, verificare che sia adatta a un repo pubblico.
 - Preferire semplicità: niente build step extra oltre a quello nativo di Jekyll/GH Pages, a meno che Marco non chieda esplicitamente qualcosa che lo richieda (es. componenti interattivi → allora si valuta Astro o JS puro sopra Jekyll).
 - Chiedere prima di aggiungere dipendenze, plugin Jekyll non whitelisted da GH Pages, o cambiare la strategia di deploy.
+
+## Schermate dei progetti
+
+- Le immagini stanno in `assets/images/projects/<slug>/`, in WebP (telefono: alte 1100 px; schermate larghe: 1280 px). Se la
+  schermata cambia con la lingua il nome finisce in `.it.webp` / `.en.webp`.
+- Nel front matter di entrambe le lingue: `shots:` con `file` (relativo a `assets/images/projects/`) e `alt`. La prima è anche
+  la copertina della card in home. Facoltativi: `cover_position` (es. `center`) e `cover_code` (codice al posto dell'immagine).
+- Solo dati di esempio nelle immagini, mai dati personali.

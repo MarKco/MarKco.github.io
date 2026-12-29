@@ -22,14 +22,7 @@ alt_url: /en/
     <div class="grid">
       {% assign projects = site.projects | sort: 'order' %}
       {% for project in projects %}
-        <a class="card{% if project.featured %} featured{% endif %}" href="{{ project.url | relative_url }}">
-          <span class="card-title">{{ project.title }}</span>
-          <span class="card-tagline">{{ project.tagline }}</span>
-          <span class="tags">
-            {% if project.language %}<span class="tag">{{ project.language }}</span>{% endif %}
-            {% if project.playstore %}<span class="tag">Play Store</span>{% endif %}
-          </span>
-        </a>
+        {% include card.html project=project %}
       {% endfor %}
     </div>
   </div>

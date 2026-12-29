@@ -1,0 +1,8 @@
+{% if page.shots %}
+<div class="shots wrap" role="region" aria-label="{{ strings.shots_label }}" tabindex="0">
+  {% for shot in page.shots %}
+    {% assign src = '/assets/images/projects/' | append: shot.file | relative_url %}
+    <a href="{{ src }}"><img src="{{ src }}" alt="{{ shot.alt | escape }}"></a>
+  {% endfor %}
+</div>
+{% endif %}

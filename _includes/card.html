@@ -1,0 +1,14 @@
+{% assign cover = include.project.shots | first %}
+<a class="card{% if include.project.featured %} featured{% endif %}" href="{{ include.project.url | relative_url }}">
+  {% if cover %}
+    <span class="card-cover"><img src="{{ '/assets/images/projects/' | append: cover.file | relative_url }}" alt="" loading="lazy"{% if include.project.cover_position %} style="object-position: {{ include.project.cover_position }}"{% endif %}></span>
+  {% elsif include.project.cover_code %}
+    <span class="card-cover card-code" aria-hidden="true"><code>{{ include.project.cover_code | escape }}</code></span>
+  {% endif %}
+  <span class="card-title">{{ include.project.title }}</span>
+  <span class="card-tagline">{{ include.project.tagline }}</span>
+  <span class="tags">
+    {% if include.project.language %}<span class="tag">{{ include.project.language }}</span>{% endif %}
+    {% if include.project.playstore %}<span class="tag">Play Store</span>{% endif %}
+  </span>
+</a>
