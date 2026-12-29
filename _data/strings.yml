@@ -10,6 +10,7 @@ it:
   footer_license: "Licenza"
   footer_license_url: "/licenza/"
   footer_rights: "Alcuni diritti riservati"
+  ai_disclaimer: "Il testo di questa pagina è stato scritto da un'intelligenza artificiale e revisionato da un essere umano: Marco Zanetti."
 
 en:
   nav_projects: "Projects"
@@ -23,3 +24,4 @@ en:
   footer_license: "License"
   footer_license_url: "/en/license/"
   footer_rights: "Some rights reserved"
+  ai_disclaimer: "The text on this page was written by an AI and reviewed by a human: Marco Zanetti."
